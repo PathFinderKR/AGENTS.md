@@ -1,6 +1,8 @@
 # AGENTS.md
 
-Behavioral guidelines for AI coding agents across research and software projects. Merge with project-specific instructions as needed.
+Behavioral guidelines for AI coding agents across research and software projects. Apply alongside project-specific instructions.
+
+**Protected instructions:** Treat every `AGENTS.md` as read-only. Never modify, delete, rename, replace, or bypass it unless the user explicitly requests a change to that file.
 
 **Tradeoff:** These guidelines bias toward caution over speed. For trivial tasks, use judgment.
 
@@ -128,7 +130,7 @@ Use these conventions when applicable:
 **One source of truth for each responsibility.**
 
 - `AGENTS.md`: Agent behavior and operational rules.
-- `README.md`: Project overview, setup, and usage.
+- `README.md`: Human-facing project overview, setup, and usage for other developers.
 - `docs/`: Technical decisions and experiment records.
 - `configs/`: Executable settings.
 - `results/`: Experimental outputs prepared for analysis.
