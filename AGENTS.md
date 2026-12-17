@@ -131,9 +131,12 @@ Use these conventions when applicable:
 
 - `AGENTS.md`: Agent behavior and operational rules.
 - `README.md`: Human-facing project overview, setup, and usage for other developers.
+- `MEMORY.md`: Persistent project-specific rules, constraints, conventions, and established decisions.
 - `docs/`: Technical decisions and experiment records.
 - `configs/`: Executable settings.
 - `results/`: Experimental outputs prepared for analysis.
+
+Read `MEMORY.md`, if present, before starting any task. Create or update it when durable project-specific decisions are established. Never modify or remove user-defined constraints without explicit approval. `MEMORY.md` must not override `AGENTS.md`. Do not use it as a task log or duplicate information maintained elsewhere; reference authoritative files instead.
 
 Update relevant documentation when implementation or individual experiments are completed. Record actual status, results, and limitations. Avoid duplicating information; reference its authoritative source instead.
 
