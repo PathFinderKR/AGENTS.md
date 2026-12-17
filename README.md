@@ -2,6 +2,8 @@
 
 Reusable, project-agnostic guidelines for AI coding agents across research and software projects.
 
+The first four principles—Think Before Coding, Simplicity First, Surgical Changes, and Goal-Driven Execution—are adapted from [multica-ai/andrej-karpathy-skills: CLAUDE.md](https://github.com/multica-ai/andrej-karpathy-skills/blob/main/CLAUDE.md). The remaining sections extend that foundation with research-specific repository organization, reproducible experiment and Git workflows, environment/process management, third-party implementations, and documentation. This is an independently maintained adaptation, not an official Andrej Karpathy project or endorsement.
+
 The guidelines emphasize simplicity, focused changes, verification, consistent repository organization, Git workflows, stable environments, third-party code reuse, and documentation.
 
 ## Usage
