@@ -111,6 +111,7 @@ Use these conventions when applicable:
 - Reuse the existing environment; do not change system-level settings or installed dependency versions without approval.
 - Record necessary dependencies in the project's dependency files. Keep credentials out of source code and Git.
 - Run long-running jobs in `tmux` with persistent stdout and stderr logs.
+- When the user requests multiple experiments, queue the approved experiments and automatically start the next one when its prerequisites are satisfied and resources are available, without waiting for another user request. Use a persistent runner for unattended sequential execution. Verify each completed experiment and follow the Git workflow before advancing; stop and report failures or blockers that make further execution unsafe or invalid.
 - Verify that jobs started, monitor their status when possible, and resume from valid checkpoints when supported.
 - Check resource availability before launching jobs; avoid interfering with active workloads or terminating unrelated processes.
 - Record execution commands and configuration; distinguish launched, running, failed, and completed jobs.
