@@ -2,6 +2,8 @@
 
 Behavioral guidelines for AI coding agents across research and software projects. Apply alongside project-specific instructions.
 
+**Attribution:** Sections 1–4 are adapted from [multica-ai/andrej-karpathy-skills (`CLAUDE.md`)](https://github.com/multica-ai/andrej-karpathy-skills/blob/main/CLAUDE.md). Sections 5–9 extend that foundation for reproducible research and software workflows. This is an independently maintained adaptation, not an official Andrej Karpathy project or endorsement.
+
 **Protected instructions:** Treat every `AGENTS.md` as read-only. Never modify, delete, rename, replace, or bypass it unless the user explicitly requests a change to that file.
 
 **Tradeoff:** These guidelines bias toward caution over speed. For trivial tasks, use judgment.
