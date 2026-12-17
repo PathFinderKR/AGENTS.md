@@ -1,17 +1,19 @@
 # AGENTS.md
 
-Reusable instructions for AI coding agents working across research and software projects.
+Reusable, project-agnostic guidelines for AI coding agents across research and software projects.
 
-This repository provides a **general-purpose `AGENTS.md`** focused on focused code changes, verification, consistent project organization, Git workflows, stable environments, responsible third-party code reuse, and documentation.
+The guidelines emphasize simplicity, focused changes, verification, consistent repository organization, Git workflows, stable environments, third-party code reuse, and documentation.
 
-The guidelines are intentionally **project-agnostic**. They describe *how an agent should work*, not what a particular project does or which tools it must use.
+## Usage
 
-## Use
+Copy [AGENTS.md](./AGENTS.md) into your project, or install it as a global instruction file if your coding agent supports one. Keep it read-only unless the user explicitly requests a change.
 
-Copy [AGENTS.md](./AGENTS.md) into your project, or use it as a global agent instruction file if your coding agent supports one. Add project-specific commands, constraints, and conventions separately.
+Keep project documentation and agent context separate:
 
-- **`AGENTS.md`** — agent behavior and working rules
-- **Project `README.md`** — project overview, setup, and usage
-- **Project-specific instructions** — environment commands, tests, and exceptions
+| File | Purpose |
+|---|---|
+| `AGENTS.md` | Common agent behavior and operational rules |
+| `README.md` | Project overview, setup, and usage for developers |
+| `MEMORY.md` | Persistent project-specific rules, constraints, and established decisions |
 
-The rules are guidelines rather than a replacement for project-specific requirements.
+Use `MEMORY.md` for durable project context, not temporary task logs. Keep detailed configurations and experimental records in their authoritative files.
